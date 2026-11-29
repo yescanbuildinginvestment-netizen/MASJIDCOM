@@ -1,6 +1,0 @@
-MASJIDCOM — MVP unifie
-Version: 1.0.0
-Date de construction: 2026-11-27
-Statut: demonstration locale testee (pas production)
-Runtime: Node.js >= 22.5
-Base locale: SQLite via node:sqlite
