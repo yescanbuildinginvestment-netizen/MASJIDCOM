@@ -1,0 +1,16 @@
+{
+  "name": "masjidcom-platform",
+  "version": "1.0.1",
+  "private": true,
+  "description": "MASJIDCOM — plateforme de coordination sociale, économique et solidaire",
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-sqlite src/server.mjs",
+    "dev": "node --experimental-sqlite --watch src/server.mjs",
+    "test": "node --experimental-sqlite --test",
+    "check": "node --experimental-sqlite --check src/server.mjs && node --experimental-sqlite --check src/db.mjs && node --experimental-sqlite --check src/env.mjs && node --experimental-sqlite --check public/app.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

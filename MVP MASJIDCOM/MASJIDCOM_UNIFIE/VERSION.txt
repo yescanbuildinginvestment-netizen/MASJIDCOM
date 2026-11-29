@@ -1,0 +1,5 @@
+MASJIDCOM — Plateforme unifiée
+Version: 1.0.1
+Correctif: activation explicite de --experimental-sqlite pour Node.js 22.5–22.12
+Runtime: Node.js >= 22.5
+Base locale: SQLite via node:sqlite
